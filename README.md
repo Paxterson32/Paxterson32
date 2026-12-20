@@ -1,6 +1,6 @@
 # Pierre ESSOU KAKPO
 
-**Ingénieur R&D en monétique et systèmes de paiement électronique** · Ingénieur en sécurité des systèmes d'information (ENSIAS, major de promotion)
+**Ingénieur R&D en monétique et systèmes de paiement électronique** · Ingénieur en sécurité des systèmes d'information (ENSIAS)
 
 Je travaille sur des solutions de paiement électronique pour des banques en Afrique et en Asie : développement de modules, mise en production chez les clients et sécurisation des accès. Je m'intéresse particulièrement au point de rencontre entre la monétique et la cybersécurité.
 
